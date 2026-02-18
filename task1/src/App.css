@@ -1,0 +1,79 @@
+/* фон всей страницы */
+.app {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #1e293b, #0f172a 60%);
+  padding: 60px 20px;
+  font-family: "Segoe UI", sans-serif;
+  color: #f1f5f9;
+}
+
+/* центрирование */
+.wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.mainTitle {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* сетка карточек */
+.cards {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 900px) {
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .wide {
+    grid-column: span 2;
+  }
+}
+
+/* стеклянные карточки */
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.glass h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 8px;
+}
+
+/* список */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+/* footer внутри fragment */
+footer small {
+  opacity: 0.6;
+}
+
+

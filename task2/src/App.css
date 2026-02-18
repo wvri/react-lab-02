@@ -1,0 +1,93 @@
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0ea5e9, #a78bfa, #fb7185);
+  padding: 32px 16px;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.topbar {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 18px 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  margin-bottom: 18px;
+}
+
+.title {
+  margin: 0;
+  font-size: 24px;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  opacity: 0.75;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 800px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .cardWide {
+    grid-column: span 2;
+  }
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.12);
+}
+
+.cardTitle {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.cardBody {
+  border-radius: 12px;
+  padding: 12px;
+  background: rgba(15, 23, 42, 0.04);
+}
+
+/* Список красивее */
+ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+li {
+  margin: 6px 0;
+}
+
+/* Немного аккуратнее разделители внутри FragmentLayout */
+header h1 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+main p {
+  margin: 0 0 8px;
+}
+
+footer small {
+  opacity: 0.7;
+}
+
+.footer {
+  margin-top: 16px;
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  font-weight: 600;
+}
